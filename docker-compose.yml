@@ -1,0 +1,11 @@
+services:
+  signature-ai:
+    build: .
+    image: signature-ai
+    container_name: signature-ai-dev
+    stdin_open: true
+    tty: true
+    volumes:
+      - .:/app
+      - ../data:/data
+      - ./output:/app/output

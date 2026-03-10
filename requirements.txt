@@ -1,0 +1,7 @@
+ultralytics
+opencv-python-headless
+torch
+torchvision
+numpy
+pdf2image
+Pillow
